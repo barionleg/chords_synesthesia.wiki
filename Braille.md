@@ -1,5 +1,5 @@
-Welcome to the BrailleTermWeb wiki!
-
+[Welcome to the BrailleTermWeb wiki!
+](https://github.com/aibolem/BrailleTermWeb_Austereich/wiki/)
 
 14 links
 
