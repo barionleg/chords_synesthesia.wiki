@@ -26,6 +26,9 @@ https://barionleg.github.io/waaw/tabex.html
 
 <img src="https://raw.githubusercontent.com/barionleg/chords_synesthesia/b817820c67a559c9590cdff9a592705dee6643bb/p8iano.svg" height="100%"/>
 
-STEP SEQUENCER
+[STEP SEQUENCER](https://en.wikipedia.org/wiki/Diatonic_scale#:~:text=The%20modern%20piano%20keyboard%20is%20based%20on%20the%20interval%20patterns%20of%20the%20diatonic%20scale.%20Any%20sequence%20of%20seven%20successive%20white%20keys%20plays%20a%20diatonic%20scale.)
 
 ![image](https://github.com/user-attachments/assets/6b8f43a2-3350-4439-a553-59ea91c00b19)
+
+
+![image](https://github.com/user-attachments/assets/388de024-ce7d-4d36-9988-82e249a6993f)
