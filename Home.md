@@ -36,3 +36,58 @@ https://barionleg.github.io/waaw/tabex.html
 
 
 Keyboard of a Letter-Printing Telegraph Set built by [Siemens & Halske](https://en.wikipedia.org/wiki/Siemens_%26_Halske) in Saint Petersburg, Russia, ca. 1900
+
+# Notes in C major:	C	 	D	 	E	 	F	 	G	 	A	 	B	 	C
+
+# Degrees in solfège:	Do	 	Re	 	Mi	 	Fa	 	Sol	 	La	 	Ti	 	Do
+
+# Interval sequence:	 	T	 	T	 	S	 	T	 	T	 	T	 	S
+
+The seen degrees of the scale are also known by traditional names, especially when used in a tonal context:
+
+1st – [Tonic](https://en.wikipedia.org/wiki/Tonic_(music)) (key note)
+2nd – [Supertonic](https://en.wikipedia.org/wiki/Supertonic)
+3rd – [Mediant](https://en.wikipedia.org/wiki/Mediant)
+4th – [Subdominant](https://en.wikipedia.org/wiki/Subdominant)
+5th – [Dominant](https://en.wikipedia.org/wiki/Dominant_(music))
+6th – [Submediant](https://en.wikipedia.org/wiki/Submediant)
+7th – [Leading tone](https://en.wikipedia.org/wiki/Leading-tone)
+(8th – [Tonic](https://en.wikipedia.org/wiki/Tonic_(music)))
+
+<html>
+<body>
+<!--StartFragment-->
+I / i(Major/Minor) | ii / iio | iii / III | IV / iv | V / v | vi / VI | viio / VII
+-- | -- | -- | -- | -- | -- | --
+Tonic | SupertonicSp | MediantDp, Tkp, tP, [D](Sp) | Subdominant | Dominant | SubmediantTp, sP, tCp | Leading toneD̸7 | SubtonicdP
+C | D | E♮ / E♭(Major/Minor) | F | G | A♮ / A♭(Major/Minor) | B♮ / B♭(Major/Minor)
+
+<!--EndFragment-->
+</body>
+</html>I / i
+(Major/Minor)	ii / iio	iii / III	IV / iv	V / v	vi / VI	viio / VII
+Tonic
+
+[Supertonic](https://en.wikipedia.org/wiki/Supertonic)
+[Sp](https://en.wikipedia.org/wiki/Parallel_and_counter_parallel)
+
+[Mediant](https://en.wikipedia.org/wiki/Mediant)
+[Dp](https://en.wikipedia.org/wiki/Parallel_and_counter_parallel), [Tkp](https://en.wikipedia.org/wiki/Parallel_and_counter_parallel), [tP](https://en.wikipedia.org/wiki/Parallel_and_counter_parallel), [[D](Sp)](https://en.wikipedia.org/wiki/Terzschritt)
+
+[Subdominant](https://en.wikipedia.org/wiki/Subdominant)
+
+[Dominant](https://en.wikipedia.org/wiki/Dominant_(music))
+
+[Submediant](https://en.wikipedia.org/wiki/Submediant)
+[Tp](https://en.wikipedia.org/wiki/Parallel_and_counter_parallel), [sP](https://en.wikipedia.org/wiki/Parallel_and_counter_parallel), [tCp](https://en.wikipedia.org/wiki/Parallel_and_counter_parallel)
+
+[Leading tone](https://en.wikipedia.org/wiki/Leading_tone)
+[D̸7](https://en.wikipedia.org/wiki/Dominant_seventh_chord)
+
+[Subtonic](https://en.wikipedia.org/wiki/Subtonic)
+[dP](https://en.wikipedia.org/wiki/Parallel_and_counter_parallel)
+
+C	D	E♮ / E♭
+(Major/Minor)	F	G	A♮ / A♭
+(Major/Minor)	B♮ / B♭
+(Major/Minor)
