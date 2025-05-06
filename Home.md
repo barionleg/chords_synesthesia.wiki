@@ -94,7 +94,6 @@ C	D	E♮ / E♭
 
 
 
-<img src="https://raw.githubusercontent.com/barionleg/chords_synesthesia/b817820c67a559c9590cdff9a592705dee6643bb/p8iano.svg" height="100%"/>
-
+diatonicchordscircle.svg
 
 <img src="https://raw.githubusercontent.com/barionleg/chords_synesthesia/e2365cbe5893f5bed47ac992b2936e8907c8f239/diatonicchordscircle.svg" height="100%"/>
