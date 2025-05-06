@@ -30,5 +30,9 @@ https://barionleg.github.io/waaw/tabex.html
 
 ![image](https://github.com/user-attachments/assets/6b8f43a2-3350-4439-a553-59ea91c00b19)
 
+[ჸLeTTer-Printing MOCიKBაЛ Telegraph Keyboard](https://en.wikipedia.org/wiki/Musical_keyboard) 
 
 ![image](https://github.com/user-attachments/assets/388de024-ce7d-4d36-9988-82e249a6993f)
+
+
+Keyboard of a Letter-Printing Telegraph Set built by [Siemens & Halske](https://en.wikipedia.org/wiki/Siemens_%26_Halske) in Saint Petersburg, Russia, ca. 1900
