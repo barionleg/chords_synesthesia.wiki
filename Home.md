@@ -92,7 +92,7 @@ C	D	E♮ / E♭
 (Major/Minor)	B♮ / B♭
 (Major/Minor)
 
-
+https://en.wikipedia.org/wiki/Diatonic_scale
 
 diatonicchordscircle.svg
 
